@@ -29,6 +29,7 @@ Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
   (`0029`)
 - `Semaphore#add` did not accept callbacks with typed arguments, and did not
   return the callback's result. (`0030`)
+- `ApplicationV2` was missing the static `waitForImages`. (`0031`)
 
 ## 14.369.1
 

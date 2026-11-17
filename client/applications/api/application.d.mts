@@ -459,6 +459,12 @@ export default abstract class ApplicationV2<
     static parseCSSDimension(style: string, parentDimension: number): number;
 
     /**
+     * Wait for any images in the given element to load.
+     * @param element The element.
+     */
+    static waitForImages(element: HTMLElement): Promise<void>;
+
+    /**
      * Wait for a CSS transition to complete for an element.
      * @param element  The element which is transitioning
      * @param  timeout A timeout in milliseconds in case the transitionend event does not occur
