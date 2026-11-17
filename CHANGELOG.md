@@ -14,6 +14,7 @@ Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
 - The `levels` set on placeable documents was typed to hold `null`, which
   Foundry never stores. (`0019`)
 - `Drawing` was missing `interface`. (`0020`)
+- `Note` was missing `author`. (`0021`)
 
 ## 14.369.1
 
