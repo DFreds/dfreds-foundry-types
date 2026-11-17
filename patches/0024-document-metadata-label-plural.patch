@@ -1,0 +1,11 @@
+diff --git a/common/abstract/document.d.mts b/common/abstract/document.d.mts
+--- a/common/abstract/document.d.mts
++++ b/common/abstract/document.d.mts
+@@ -711,6 +711,7 @@ export interface DocumentMetadata {
+     name: string;
+     collection: string;
+     label: string;
++    labelPlural?: string;
+     coreTypes: readonly string[];
+     embedded: Record<string, string>;
+     hasTypeData: boolean;

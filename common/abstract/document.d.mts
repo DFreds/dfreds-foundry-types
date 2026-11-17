@@ -711,6 +711,7 @@ export interface DocumentMetadata {
     name: string;
     collection: string;
     label: string;
+    labelPlural?: string;
     coreTypes: readonly string[];
     embedded: Record<string, string>;
     hasTypeData: boolean;

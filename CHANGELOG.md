@@ -18,6 +18,7 @@ Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
 - `NoteDocument`, `DrawingDocument` and `AmbientSoundDocument` were missing
   their static methods, such as `create`. (`0022`)
 - `Scene.metadata` was missing `defaultLevelId`. (`0023`)
+- The base `Document` metadata was missing `labelPlural`. (`0024`)
 
 ## 14.369.1
 
