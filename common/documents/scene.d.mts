@@ -53,6 +53,8 @@ export interface SceneMetadata extends DocumentMetadata {
     label: "DOCUMENT.Scene";
     labelPlural: "DOCUMENT.Scenes";
     preserveOnImport: string[];
+    /** The _id of the Level created with every new Scene */
+    defaultLevelId: string;
 }
 
 type SceneSchema = {
