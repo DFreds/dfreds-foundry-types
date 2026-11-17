@@ -9,6 +9,8 @@ Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
 
 - pf2e now types `TokenDocument#overrides`, so `0014` only adds the `clone`
   overloads and `addSource`.
+- `Hooks` was missing `onError`, and callbacks for hooks without their own types
+  could not declare parameter types. (`0018`)
 
 ## 14.369.1
 

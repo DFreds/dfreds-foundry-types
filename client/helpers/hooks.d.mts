@@ -145,7 +145,7 @@ export default class Hooks {
     static on(...args: HookParamsUpdate<Scene, "Scene">): number;
     static on(...args: HookParamsUpdateWorldTime): number;
     static on(...args: HookParamsGetProseMirrorMenuDropDowns): number;
-    static on(...args: HookParameters<string, unknown[]>): number;
+    static on(...args: HookParameters<string, any[]>): number;
 
     /**
      * Register a callback handler for an event which is only triggered once the first time the event occurs.
@@ -190,7 +190,7 @@ export default class Hooks {
     static once(...args: HookParamsUpdate<Scene, "Scene">): number;
     static once(...args: HookParamsUpdateWorldTime): number;
     static once(...args: HookParamsI18nInit): number;
-    static once(...args: HookParameters<string, unknown[]>): number;
+    static once(...args: HookParameters<string, any[]>): number;
 
     /**
      * Unregister a callback handler for a particular hook event
@@ -208,6 +208,22 @@ export default class Hooks {
      * @param args  Arguments passed to the hook callback functions
      */
     static callAll(hook: string, ...args: unknown[]): boolean;
+
+    /**
+     * Notify subscribers that an error has occurred within foundry.
+     * @param location        The method where the error was caught.
+     * @param error           The error.
+     * @param options         Additional options to configure behaviour.
+     * @param options.msg     A message which should prefix the resulting error or notification.
+     * @param options.log     The level at which to log the error to console (if at all).
+     * @param options.notify  The level at which to spawn a notification in the UI (if at all).
+     * @param options.data    Additional data to pass to the hook subscribers.
+     */
+    static onError(
+        location: string,
+        error: unknown,
+        options?: { msg?: string; log?: string | null; notify?: string | null; [key: string]: unknown },
+    ): void;
 
     /**
      * Call hook listeners in the order in which they were registered.
