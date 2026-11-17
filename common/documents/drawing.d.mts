@@ -60,6 +60,8 @@ type DrawingSchema = {
     name: fields.StringField;
     /** The _id of the user who created the drawing */
     author: fields.ForeignDocumentField<BaseUser, true, false, true>;
+    /** Is the drawing part of the interface layer instead of the scene? */
+    interface: fields.BooleanField;
     /** The geometric shape of the drawing */
     shape: fields.EmbeddedDataField<data.ShapeData<BaseDrawing<BaseScene | null>>>;
     /** The x-coordinate position of the top-left corner of the drawn shape */
