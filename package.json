@@ -1,6 +1,6 @@
 {
     "name": "@dfreds/foundry-types",
-    "version": "14.369.1",
+    "version": "14.370.0",
     "description": "Type definitions for the Foundry VTT client, versioned to match Foundry itself",
     "type": "module",
     "types": "./index.d.mts",
@@ -92,6 +92,6 @@
         "typescript": "^5.9.3",
         "typescript-eslint": "^8.59.1"
     },
-    "foundryVersion": "14.369",
-    "pf2eCommit": "d1412e4ff05"
+    "foundryVersion": "14.370",
+    "pf2eCommit": "2a509c19664"
 }

@@ -3,6 +3,13 @@
 Each version matches the Foundry VTT version its types describe. See the README
 for how the numbering works.
 
+## 14.370.0
+
+Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
+
+- pf2e now types `TokenDocument#overrides`, so `0014` only adds the `clone`
+  overloads and `addSource`.
+
 ## 14.369.1
 
 Synced from pf2e `v14-dev` at commit `d1412e4ff05`.
