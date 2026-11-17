@@ -12,6 +12,8 @@ export class HandlebarsApplication extends ApplicationV2 {
     /** A record of all rendered template parts. */
     get parts(): Record<string, HTMLElement>;
 
+    override render(options?: boolean | DeepPartial<HandlebarsRenderOptions>): Promise<this>;
+
     protected override _configureRenderOptions(options: HandlebarsRenderOptions): void;
 
     /** Allow subclasses to dynamically configure render parts. */
