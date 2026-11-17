@@ -1818,7 +1818,7 @@ export class JavaScriptField<
 /**
  * A nullable set field used to reference a set of specific Scene Level documents.
  */
-export class SceneLevelsSetField extends SetField<DocumentIdField<string>> {
+export class SceneLevelsSetField extends SetField<DocumentIdField<string, true, false, true>> {
     /**
      * @param options Options which configure the behavior of the field
      * @param context Additional context which describes the field
