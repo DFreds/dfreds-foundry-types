@@ -21,6 +21,8 @@ Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
 - The base `Document` metadata was missing `labelPlural`. (`0024`)
 - The prepared `ActiveEffect#duration` typed `remaining` as a string. It is a
   number. `secondsRemaining` was missing. (`0025`)
+- `Game#togglePause` took the old `push` boolean instead of the options object,
+  and returned nothing instead of the new paused state. (`0026`)
 
 ## 14.369.1
 

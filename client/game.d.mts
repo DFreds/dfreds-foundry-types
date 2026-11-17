@@ -233,7 +233,13 @@ export default class Game<
      * @param pause The new pause state
      * @param push  Push the pause state change to other connected clients?
      */
-    togglePause(pause: boolean, push?: boolean): void;
+    /**
+     * Toggle the pause state of the game.
+     * @param pause   The desired pause state; true for paused, false for un-paused
+     * @param options Additional options which modify the pause operation. A boolean is the deprecated "push" flag.
+     * @returns The new paused state
+     */
+    togglePause(pause: boolean, options?: { broadcast?: boolean; userId?: string } | boolean): boolean;
 
     static getCookies(): object;
 
