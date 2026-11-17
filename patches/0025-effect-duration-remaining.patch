@@ -1,0 +1,18 @@
+diff --git a/client/documents/active-effect.d.mts b/client/documents/active-effect.d.mts
+--- a/client/documents/active-effect.d.mts
++++ b/client/documents/active-effect.d.mts
+@@ -438,8 +438,12 @@ export default interface ActiveEffect<TParent extends Actor | Item | null = Acto
+ 
+ export interface PreparedEffectDurationData extends EffectDurationData {
+     type: string;
+-    remaining?: string;
+-    label?: string;
++    /** The remaining effect duration in a quantity of the configured unit */
++    remaining: number;
++    /** The remaining effect duration in seconds, given it is possible to express it in seconds */
++    secondsRemaining?: number;
++    /** A formatted string label that represents the remaining duration */
++    label: string;
+ }
+ 
+ export {};

@@ -19,6 +19,8 @@ Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
   their static methods, such as `create`. (`0022`)
 - `Scene.metadata` was missing `defaultLevelId`. (`0023`)
 - The base `Document` metadata was missing `labelPlural`. (`0024`)
+- The prepared `ActiveEffect#duration` typed `remaining` as a string. It is a
+  number. `secondsRemaining` was missing. (`0025`)
 
 ## 14.369.1
 
