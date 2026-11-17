@@ -48,7 +48,7 @@ export default class CombatTracker<TCombat extends Combat | null = Combat | null
      * Format a tooltip for displaying overflowing effects.
      * @param effects The effect names and icons.
      */
-    protected _formatEffectsTooltip(effects: { img: string; name: string }[]): string;
+    protected _formatEffectsTooltip(effects: { img: string | null; name: string }[]): string;
 
     /**
      * Retrieve a source image for a combatant. If it is a video, use the first frame.
