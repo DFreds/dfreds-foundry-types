@@ -1,0 +1,61 @@
+diff --git a/client/documents/note.d.mts b/client/documents/note.d.mts
+--- a/client/documents/note.d.mts
++++ b/client/documents/note.d.mts
+@@ -1,10 +1,12 @@
+ import Note from "../canvas/placeables/note.mjs";
+ import { BaseNote, JournalEntry, JournalEntryPage, Scene } from "./_module.mjs";
+-import { CanvasDocument } from "./abstract/canvas-document.mjs";
++import { CanvasDocument, CanvasDocumentStatic } from "./abstract/canvas-document.mjs";
+ 
+-declare const CanvasBaseNote: new <TParent extends Scene | null>(
+-    ...args: any
+-) => BaseNote<TParent> & CanvasDocument<TParent>;
++interface CanvasBaseNoteStatic extends Omit<typeof BaseNote, "new">, CanvasDocumentStatic {}
++
++declare const CanvasBaseNote: {
++    new <TParent extends Scene | null>(...args: any): BaseNote<TParent> & CanvasDocument<TParent>;
++} & CanvasBaseNoteStatic;
+ 
+ interface CanvasBaseNote<TParent extends Scene | null> extends InstanceType<typeof CanvasBaseNote<TParent>> {}
+ 
+diff --git a/client/documents/drawing.d.mts b/client/documents/drawing.d.mts
+--- a/client/documents/drawing.d.mts
++++ b/client/documents/drawing.d.mts
+@@ -1,10 +1,12 @@
+ import Drawing from "../canvas/placeables/drawing.mjs";
+ import { BaseDrawing, Scene } from "./_module.mjs";
+-import { CanvasDocument } from "./abstract/canvas-document.mjs";
++import { CanvasDocument, CanvasDocumentStatic } from "./abstract/canvas-document.mjs";
+ 
+-declare const CanvasBaseDrawing: new <TParent extends Scene | null>(
+-    ...args: any
+-) => BaseDrawing<TParent> & CanvasDocument<TParent>;
++interface CanvasBaseDrawingStatic extends Omit<typeof BaseDrawing, "new">, CanvasDocumentStatic {}
++
++declare const CanvasBaseDrawing: {
++    new <TParent extends Scene | null>(...args: any): BaseDrawing<TParent> & CanvasDocument<TParent>;
++} & CanvasBaseDrawingStatic;
+ 
+ interface CanvasBaseDrawing<TParent extends Scene | null> extends InstanceType<typeof CanvasBaseDrawing<TParent>> {}
+ 
+diff --git a/client/documents/ambient-sound.d.mts b/client/documents/ambient-sound.d.mts
+--- a/client/documents/ambient-sound.d.mts
++++ b/client/documents/ambient-sound.d.mts
+@@ -1,11 +1,13 @@
+ import AmbientSound from "@client/canvas/placeables/sound.mjs";
+ import { BaseAmbientSound } from "./_module.mjs";
+-import { CanvasDocument } from "./abstract/canvas-document.mjs";
++import { CanvasDocument, CanvasDocumentStatic } from "./abstract/canvas-document.mjs";
+ import Scene from "./scene.mjs";
+ 
+-declare const CanvasBaseAmbientSound: new <TParent extends Scene | null>(
+-    ...args: any
+-) => BaseAmbientSound<TParent> & CanvasDocument<TParent>;
++interface CanvasBaseAmbientSoundStatic extends Omit<typeof BaseAmbientSound, "new">, CanvasDocumentStatic {}
++
++declare const CanvasBaseAmbientSound: {
++    new <TParent extends Scene | null>(...args: any): BaseAmbientSound<TParent> & CanvasDocument<TParent>;
++} & CanvasBaseAmbientSoundStatic;
+ 
+ interface CanvasBaseAmbientSound<TParent extends Scene | null> extends InstanceType<
+     typeof CanvasBaseAmbientSound<TParent>

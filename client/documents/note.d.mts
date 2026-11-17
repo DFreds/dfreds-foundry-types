@@ -1,10 +1,12 @@
 import Note from "../canvas/placeables/note.mjs";
 import { BaseNote, JournalEntry, JournalEntryPage, Scene } from "./_module.mjs";
-import { CanvasDocument } from "./abstract/canvas-document.mjs";
+import { CanvasDocument, CanvasDocumentStatic } from "./abstract/canvas-document.mjs";
 
-declare const CanvasBaseNote: new <TParent extends Scene | null>(
-    ...args: any
-) => BaseNote<TParent> & CanvasDocument<TParent>;
+interface CanvasBaseNoteStatic extends Omit<typeof BaseNote, "new">, CanvasDocumentStatic {}
+
+declare const CanvasBaseNote: {
+    new <TParent extends Scene | null>(...args: any): BaseNote<TParent> & CanvasDocument<TParent>;
+} & CanvasBaseNoteStatic;
 
 interface CanvasBaseNote<TParent extends Scene | null> extends InstanceType<typeof CanvasBaseNote<TParent>> {}
 

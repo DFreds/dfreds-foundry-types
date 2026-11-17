@@ -15,6 +15,8 @@ Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
   Foundry never stores. (`0019`)
 - `Drawing` was missing `interface`. (`0020`)
 - `Note` was missing `author`. (`0021`)
+- `NoteDocument`, `DrawingDocument` and `AmbientSoundDocument` were missing
+  their static methods, such as `create`. (`0022`)
 
 ## 14.369.1
 

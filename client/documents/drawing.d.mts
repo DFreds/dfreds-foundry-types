@@ -1,10 +1,12 @@
 import Drawing from "../canvas/placeables/drawing.mjs";
 import { BaseDrawing, Scene } from "./_module.mjs";
-import { CanvasDocument } from "./abstract/canvas-document.mjs";
+import { CanvasDocument, CanvasDocumentStatic } from "./abstract/canvas-document.mjs";
 
-declare const CanvasBaseDrawing: new <TParent extends Scene | null>(
-    ...args: any
-) => BaseDrawing<TParent> & CanvasDocument<TParent>;
+interface CanvasBaseDrawingStatic extends Omit<typeof BaseDrawing, "new">, CanvasDocumentStatic {}
+
+declare const CanvasBaseDrawing: {
+    new <TParent extends Scene | null>(...args: any): BaseDrawing<TParent> & CanvasDocument<TParent>;
+} & CanvasBaseDrawingStatic;
 
 interface CanvasBaseDrawing<TParent extends Scene | null> extends InstanceType<typeof CanvasBaseDrawing<TParent>> {}
 
