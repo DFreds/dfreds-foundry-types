@@ -24,6 +24,7 @@ Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
 - `Game#togglePause` took the old `push` boolean instead of the options object,
   and returned nothing instead of the new paused state. (`0026`)
 - `render` on Handlebars applications did not accept `parts`. (`0027`)
+- `Token#effects` was missing `bg` and `overlay`. (`0028`)
 
 ## 14.369.1
 

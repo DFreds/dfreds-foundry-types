@@ -63,7 +63,7 @@ export default class Token<TDocument extends TokenDocument = TokenDocument> exte
     border: PIXI.Graphics;
 
     /** The effects icons of temporary ActiveEffects that are applied to the Actor of this Token. */
-    effects: PIXI.Container;
+    effects: PIXI.Container & { bg: PIXI.Graphics; overlay: PIXI.Sprite | null };
 
     /** The attribute bars of this Token. */
     bars: PIXI.Container;
