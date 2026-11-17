@@ -43,6 +43,7 @@ declare global {
         export import Color = foundry.utils.Color;
         export import fromUuidSync = foundry.utils.fromUuidSync;
         export import fromUuid = foundry.utils.fromUuid;
+        export import getDocumentClass = foundry.utils.getDocumentClass;
     }
 }
 
