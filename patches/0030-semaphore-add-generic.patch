@@ -1,0 +1,12 @@
+diff --git a/common/utils/semaphore.d.mts b/common/utils/semaphore.d.mts
+--- a/common/utils/semaphore.d.mts
++++ b/common/utils/semaphore.d.mts
+@@ -42,7 +42,7 @@ export default class Semaphore {
+      * @param args Function arguments
+      * @returns A promise that resolves once the added function is executed
+      */
+-    add(fn: (...args: unknown[]) => unknown, ...args: unknown[]): Promise<void>;
++    add<TArgs extends unknown[], TReturn>(fn: (...args: TArgs) => TReturn, ...args: TArgs): Promise<Awaited<TReturn>>;
+ 
+     /**
+      * Abandon any tasks which have not yet concluded

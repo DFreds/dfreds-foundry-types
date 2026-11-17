@@ -27,6 +27,8 @@ Synced from pf2e `v14-dev` at commit `2a509c19664`, moving to Foundry 14.370.
 - `Token#effects` was missing `bg` and `overlay`. (`0028`)
 - `CombatTracker#_formatEffectsTooltip` did not accept effects with no image.
   (`0029`)
+- `Semaphore#add` did not accept callbacks with typed arguments, and did not
+  return the callback's result. (`0030`)
 
 ## 14.369.1
 
